@@ -1,6 +1,7 @@
 import streamlit as st
 import joblib
 import string
+import nltk
 from nltk.corpus import stopwords
 
 # ------------------ Page Config ------------------
