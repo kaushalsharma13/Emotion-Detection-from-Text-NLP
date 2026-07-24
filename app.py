@@ -116,7 +116,7 @@ st.markdown(
 )
 
 st.markdown(
-    "<p class='subtitle'>Detect emotions from text using Machine Learning</p>",
+    "<p class='subtitle'>Detect emotions from text using Machine Learning/NLP</p>",
     unsafe_allow_html=True
 )
 
