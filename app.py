@@ -1,8 +1,8 @@
 import streamlit as st
 import joblib
 import string
-import nltk
-from nltk.corpus import stopwords
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+
 
 # ------------------ Page Config ------------------
 st.set_page_config(
@@ -18,7 +18,7 @@ emotion_map = joblib.load("emotion_number.pkl")
 
 reverse_map = {v: k for k, v in emotion_map.items()}
 
-stop_words = set(stopwords.words("english"))
+stop_words = ENGLISH_STOP_WORDS
 
 # ------------------ CSS ------------------
 st.markdown("""
